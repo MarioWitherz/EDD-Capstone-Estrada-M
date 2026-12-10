@@ -107,7 +107,7 @@ This source supports S2 by offering more research into the impacts of classroom 
 ### Effect on my thinking
 This source makes me wonder if breakdowns in classroom air conditioning systems may have an impact that goes beyond student comfort levels. I should investigate how often classrooms in my school suffer from temperature related issues and to what degree these impact on the concentration levels of students.
 
-## S6 — Littering Facts / Litter in America: Results from the Nation's Largest Litter Study
+## S6 — Littering Facts
 
 - Author or organization: Keep America Beautiful. Research by MidAtlantic Solid Waste Consultants.
 - Publication date: January 2010.
