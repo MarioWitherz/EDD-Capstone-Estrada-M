@@ -15,7 +15,7 @@ I will look into more sources on each, as well as the problems themselves, and s
 ## Day [2] — [12/6/26]
 
 ### Questions and searches
-I explored the three problems that I chose (The school's internet connection not always being functional, the class air conditioners not always working, and trash collecting on school property). I looked for and accessed research articles and reports about the causes, effects, and student and school implications of these problems.
+I investigated the three problems that I selected: the school's internet connection sometimes not functioning, the class air conditioners not always functioning, and trash littering around the school grounds. I searched for and retrieved research articles and reports on the issues' causes, effects and the implications for students and schools.
 
 ### Evidence and decisions
 I came across six sources that offered background information about the problems, in which the issues raised included restricted internet access causing interruptions, high or low classroom temperatures impacting schoolwork and litter present prompting further littering. These sources ranged from research articles to a government source and an education industry source.
