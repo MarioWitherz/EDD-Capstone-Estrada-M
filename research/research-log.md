@@ -11,3 +11,17 @@ I discovered that for each of the three problems there are some studies and othe
 
 ### Next steps
 I will look into more sources on each, as well as the problems themselves, and see which is the most substantial problem to research.
+
+## Day [2] — [12/6/26]
+
+### Questions and searches
+I explored the three problems that I chose (The school's internet connection not always being functional, the class air conditioners not always working, and trash collecting on school property). I looked for and accessed research articles and reports about the causes, effects, and student and school implications of these problems.
+
+### Evidence and decisions
+I came across six sources that offered background information about the problems, in which the issues raised included restricted internet access causing interruptions, high or low classroom temperatures impacting schoolwork and litter present prompting further littering. These sources ranged from research articles to a government source and an education industry source.
+
+### Reflection
+While useful to identify possible causes and effects of the three problems, these sources do not serve to demonstrate that these problems, in these forms, exist in the school where I am writing. Additionally, there were some restrictions to the research; some research about the internet was conducted on at-home internet connections, and the research about littering is from an earlier period, among other constraints.
+
+### Next steps
+I'll find out who would be impacted by each of the three problems, and seek out evidence from those people. I will make a comparison of the three problems and determine a tentative leading problem and a problem to be considered as an alternative.
