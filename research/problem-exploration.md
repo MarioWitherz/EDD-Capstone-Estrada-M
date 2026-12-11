@@ -2,7 +2,6 @@
 
 [Research log](research-log.md) | [Sources](sources.md) | [Existing approaches](existing-approaches.md) | [Recommendation](problem-recommendation.md)
 
-## Day 1 — Initial Problem Exploration
 
 ### Initial Areas Considered
 
