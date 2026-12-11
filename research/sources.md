@@ -127,3 +127,66 @@ This source follows on from S1, exploring the reasons for the build up of waste,
 
 ### Effect on my thinking
 This source makes me ponder if the build up of waste around the school property may be related to the siting of waste containers, existing litter, and the behaviour of individuals, and whether better collection and removal of waste may be a sufficient counter measure.
+
+## S7 — Behavioral Antecedent Interventions Targeting Environmental Protection/Preservation
+
+- Author or organization: Elise A. Drake and Rachael E. Budowle.
+- Publication date: Not identified in the provided document.
+- URL or DOI: https://research.fit.edu/media/site-specific/researchfitedu/coast-climate-adaptation-library/climate-communications/psychology--behavior/Drake--Budowle.-Behavioral-Antecedent-Interventions.pdf
+- Date accessed: December 10, 2026.
+- Source type: Research review.
+- Problem(s) investigated: Trash accumulating on school grounds.
+
+### Relevant findings
+The review discusses ways to encourage people to dispose of waste properly. It describes research involving trash receptacles, signs, and prompts to discourage littering. One study found that placing trash receptacles along a highway reduced roadside litter by 29%. Other studies found that decorated receptacles and specific signs encouraged proper waste disposal.
+
+### Credibility and limitations
+The review uses findings from previous research, including field experiments. However, many of the studies it discusses are older and were not conducted in schools. The publication date and original publication information were not visible in the provided document.
+
+### Connection to other evidence
+This source connects to S1 because both discuss ways to manage waste. It also connects to S6 because it examines how trash receptacles and environmental prompts may influence littering behavior.
+### Effect on my thinking
+This source shows that the number and design of trash receptacles may influence littering. It also makes me consider whether the placement of trash cans around school could contribute to the problem.
+
+## S8 — Social Dynamics of Littering and Adaptive Cleaning Strategies Explored Using Agent-Based Modelling
+
+- Author or organization: Ruggero Rangoni and Wander Jager.
+- Publication date: March 31, 2017.
+- URL or DOI: https://www.jasss.org/20/2/1.html
+- Date accessed: December 10, 2026.
+- Source type: Scholarly research article.
+- Problem(s) investigated: Trash accumulating on school grounds.
+Relevant findings
+
+### Relevant findings
+The researchers used an agent-based computer model to examine littering behavior and different cleaning strategies. Their results suggest that adaptive cleaning schedules can be more effective and less expensive than fixed cleaning schedules. The study also found that assigning cleaners to specific areas may help prevent litter from accumulating in unattended locations.
+
+### Credibility and limitations
+The article was published in the Journal of Artificial Societies and Social Simulation. Its model was based partly on empirical research, but the authors explain that simulations cannot predict exact real-world results. The study focuses on public spaces rather than school grounds.
+
+### Connection to other evidence
+This source connects to S6 because both examine how existing litter can encourage additional littering. However, S6 focuses more on littering behavior, while this study examines how cleaning strategies may influence it.
+
+### Effect on my thinking
+This source shows that regular cleaning may not be enough if the schedule does not account for where and when litter accumulates. It makes me consider whether the timing and consistency of school cleanup could affect how much trash remains on campus.
+
+## S9 — Rapid Evidence Review of Littering Behaviour and Anti-Litter Policies
+
+- Author or organization: Brook Lyndhurst, commissioned by Zero Waste Scotland.
+- Publication date: Not identified in the provided report.
+- URL or DOI: https://www.keepscotlandbeautiful.org/media/4xeiy1pv/rapid-evidence-review-of-littering-zws.pdf
+- Date accessed: December 10, 2026.
+- Source type: Government-commissioned research report.
+- Problem(s) investigated: Trash accumulating on school grounds.
+
+### Relevant findings
+The report reviews research on littering behavior, its causes, and possible ways to reduce it. It suggests that littering can be influenced by personal responsibility, social norms, convenience, and the condition of the surrounding environment. It recommends raising awareness about what counts as litter and targeting specific situations that contribute to littering.
+
+### Credibility and limitations
+The report was commissioned by Zero Waste Scotland and reviewed 124 documents, selecting 39 for detailed review. However, the report explains that it may not be fully comprehensive because of time constraints. It also identifies gaps in research about how effective different anti-littering interventions are.
+
+### Connection to other evidence
+This source connects to S1 and S6 because all three examine waste management or littering behavior. It adds a broader review of possible approaches, including awareness campaigns and changes to the environment.
+
+### Effect on my thinking
+This source shows that awareness campaigns may be more effective when they focus on specific situations instead of using general messages. It makes me consider whether student behavior, trash can placement, and the locations where litter accumulates should all be investigated.
