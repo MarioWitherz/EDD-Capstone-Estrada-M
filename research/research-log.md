@@ -53,3 +53,21 @@ Comparing the problems helped me recognize that having research about a general 
 
 ### Next steps
 I will develop my problem recommendation by explaining why trash accumulation is worth investigating, what evidence supports it, and what information I still need before proposing a solution.
+
+## Day [5] — [12/10/26]
+
+# Questions and searches
+
+I examined my research and evaluated the evidence I found for each of my three potential problems. I then put together my problem recommendation.
+
+# Evidence and decisions
+
+Through my research I have selected trash building up around the school as the problem to be studied further, with sources S1-S9 providing me with an understanding of the problem, potential causes and some existing solutions.
+
+# Reflection
+
+I learned that research about a problem in general, doesn't prove that the problem exists at my school. I will still need to find evidence to determine how big a problem trash is around the school and what reasons there might be for this to occur.
+
+# Next steps
+
+I will conduct the required peer review, recheck my sources and assertions, and submit the research portfolio.
