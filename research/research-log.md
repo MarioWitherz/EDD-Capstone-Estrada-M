@@ -39,3 +39,17 @@ I have come across a few different causes of trash build-up. Though various solu
 
 ### Next steps
 I will now assess my three potential problems and choose one for my capstone.
+
+## Day 4 — December 10, 2026
+
+### Questions and searches
+I compared my three candidate problems, unreliable school Wi-Fi, classroom air conditioning failures, and trash accumulating on school grounds. I evaluated their supporting evidence, consequences, existing approaches, scope, potential measurements, safety, and capstone compatibility.
+
+### Evidence and decisions
+I selected trash accumulating on school grounds as my tentative leading problem because it has the largest collection of sources and several existing approaches to investigate. I selected unreliable school Wi-Fi as my backup. Sources S1–S9 support the background research across the three problems.
+
+### Reflection
+Comparing the problems helped me recognize that having research about a general issue does not prove that the issue exists at my school. Trash accumulation appears manageable to investigate, but I still need local evidence to understand its causes and frequency.
+
+### Next steps
+I will develop my problem recommendation by explaining why trash accumulation is worth investigating, what evidence supports it, and what information I still need before proposing a solution.
