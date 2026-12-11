@@ -43,31 +43,31 @@ I will now assess my three potential problems and choose one for my capstone.
 ## Day [4] — [12/8/26]
 
 ### Questions and searches
-I compared my three candidate problems, unreliable school Wi-Fi, classroom air conditioning failures, and trash accumulating on school grounds. I evaluated their supporting evidence, consequences, existing approaches, scope, potential measurements, safety, and capstone compatibility.
+I reviewed my three potential problems - the unreliable school Wi-Fi, malfunctioning classroom air conditioners, and the buildup of garbage on school property. For each, I looked at the background information, repercussions, solutions that have been attempted, the problem's scope, possible metrics for the study, harm issues, and whether a capstone would address the problem adequately.
 
 ### Evidence and decisions
-I selected trash accumulating on school grounds as my tentative leading problem because it has the largest collection of sources and several existing approaches to investigate. I selected unreliable school Wi-Fi as my backup. Sources S1–S9 support the background research across the three problems.
+I decided to tentatively recommend trash accumulation on the school's grounds as a problem to study, since it had the largest cluster of sources and several approaches that have been used. The backup would be the unreliable school Wi-Fi. Background information for the three potential problems can be found in sources S1-S9.
 
 ### Reflection
-Comparing the problems helped me recognize that having research about a general issue does not prove that the issue exists at my school. Trash accumulation appears manageable to investigate, but I still need local evidence to understand its causes and frequency.
+Through comparing these problems I realised that evidence of a problem in research doesn't necessarily mean that the problem applies to my school. Investigating the buildup of litter seems feasible but I'd still have to establish local evidence before investigating the reasons and extent of this problem.
 
 ### Next steps
-I will develop my problem recommendation by explaining why trash accumulation is worth investigating, what evidence supports it, and what information I still need before proposing a solution.
+I can improve my recommendation by explaining why trash buildup on school grounds might be a worthwhile problem to address, which evidence I currently have, and what additional information I require before finalizing the recommendation.
 
-## Day [5] — [12/10/26]
+## Day 5 — 12/10/26
 
-# Questions and searches
+### Questions and searches
 
 I examined my research and evaluated the evidence I found for each of my three potential problems. I then put together my problem recommendation.
 
-# Evidence and decisions
+### Evidence and decisions
 
 Through my research I have selected trash building up around the school as the problem to be studied further, with sources S1-S9 providing me with an understanding of the problem, potential causes and some existing solutions.
 
-# Reflection
+### Reflection
 
 I learned that research about a problem in general, doesn't prove that the problem exists at my school. I will still need to find evidence to determine how big a problem trash is around the school and what reasons there might be for this to occur.
 
-# Next steps
+### Next steps
 
 I will conduct the required peer review, recheck my sources and assertions, and submit the research portfolio.
