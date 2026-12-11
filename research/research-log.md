@@ -25,3 +25,17 @@ While useful to identify possible causes and effects of the three problems, thes
 
 ### Next steps
 I'll find out who would be impacted by each of the three problems, and seek out evidence from those people. I will make a comparison of the three problems and determine a tentative leading problem and a problem to be considered as an alternative.
+
+## Day [3] — [12/7/26]
+
+### Questions and searches
+To understand possible solutions to the problem of litter on school grounds, I researched existing interventions to reduce school littering. These were: location and design of litter bins, school litter picking, and school anti-littering education and campaigns.
+
+### Evidence and decisions
+Sources S7, S8, and S9 provided me with information on how different interventions-placement and design of litter bins, cleaning strategies, and educational interventions-address the problem of littering, along with a consideration of their limitations.
+
+### Reflection
+I have come across a few different causes of trash build-up. Though various solutions tackle some of these issues, I am not sure which of these causes is the most significant in creating the problem at my school.
+
+### Next steps
+I will now assess my three potential problems and choose one for my capstone.
