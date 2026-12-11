@@ -40,7 +40,7 @@ I have come across a few different causes of trash build-up. Though various solu
 ### Next steps
 I will now assess my three potential problems and choose one for my capstone.
 
-## Day 4 — December 10, 2026
+## Day [4] — [12/8/26]
 
 ### Questions and searches
 I compared my three candidate problems, unreliable school Wi-Fi, classroom air conditioning failures, and trash accumulating on school grounds. I evaluated their supporting evidence, consequences, existing approaches, scope, potential measurements, safety, and capstone compatibility.
