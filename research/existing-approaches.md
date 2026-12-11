@@ -1,5 +1,11 @@
+# Existing Approaches
 
-| Header 1 | Header 2 | Header 3 |
-| --- | --- | --- |
-| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
-| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 |
+| Existing approach | Intended user/context | What it does well | Documented limitation or trade-off | Evidence/source |
+|---|---|---|---|---|
+| **Approach 1: Improving trash receptacle placement** | Schools and public spaces where people regularly throw away trash. | Makes trash disposal more convenient by placing receptacles where people are likely to need them. Prompts and signs can also remind people to dispose of waste properly. | The effectiveness of receptacle placement can depend on location and user behavior. The research does not establish the best number or placement of bins for my school. | S6 — *Litter in America*; S7 — *Behavioral Antecedent Interventions Targeting Environmental Protection/Preservation*; S8 — *Social Dynamics of Littering and Adaptive Cleaning Strategies Explored Using Agent-Based Modelling*. |
+| **Approach 2: Regular and adaptive cleanup schedules** | School maintenance staff responsible for keeping outdoor areas clean. | Removes existing litter and helps prevent trash from accumulating. Adjusting cleaning schedules based on where and when litter appears may use staff time more efficiently. | S8 uses a computer simulation rather than a real school trial. Its findings may not apply directly to my school, and the most effective cleaning schedule remains unknown. | S8 — *Social Dynamics of Littering and Adaptive Cleaning Strategies Explored Using Agent-Based Modelling*. |
+| **Approach 3: Anti-litter awareness campaigns** | Students and other people who use school grounds and public spaces. | Uses signs, reminders, and educational messages to explain the effects of littering and encourage people to dispose of trash properly. | Awareness alone may not change behavior. S9 identifies gaps in the evidence about how effective different anti-litter interventions are. | S7 — *Behavioral Antecedent Interventions Targeting Environmental Protection/Preservation*; S9 — *Rapid Evidence Review of Littering Behaviour and Anti-Litter Policies*. |
+
+## Remaining Unmet Need
+
+Existing approaches address trash accumulation through convenient disposal, regular cleaning, and changing people's behavior. However, the research does not establish which approach would work best on my school's grounds. S8 is based on a computer simulation, while S9 identifies gaps in evidence about intervention effectiveness. It is supported by the sources that littering is influenced by several factors, but whether the main issue at my school is bin placement, cleaning schedules, student behavior, or a combination of these factors is still unknown. Further investigation is needed to understand what is causing the problem at my school.
