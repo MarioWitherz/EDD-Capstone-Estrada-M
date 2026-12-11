@@ -8,12 +8,8 @@
 
 This repository will document my planning, design, construction, programming, testing, evaluation, and final capstone deliverables.
 
-Exploring Three Potential Problems [https://github.com/MarioWitherz/EDD-Capstone-Estrada-M/blob/main/research/existing-approaches.md]
-
-Existing Approaches
-
-Research Log
-
-Problem Recommendation: Shared Small-Parts Workflow
-
-Source Notes
+- [Exploring Three Potential Problems](research/problem-exploration.md)
+- [Existing Approaches](research/existing-approaches.md)
+- [Research Log](research/research-log.md)
+- [Problem Recommendation: Trash Accumulating on School Grounds](research/problem-recommendation.md)
+- [Source Notes](research/sources.md)
